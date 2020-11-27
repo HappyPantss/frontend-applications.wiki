@@ -53,8 +53,9 @@ makeBarChart() {
       const x = d3.scaleBand().range([0, width]).padding(0.1);
 
       const y = d3.scaleLinear().range([height, 0]);
-
-      // append the svg object to the body of the page
+```
+### append the svg object to the body of the page
+```Javascript
       // append a 'group' element to 'svg'
       // moves the 'group' element to the top left margin
       const svg = d3
@@ -82,8 +83,10 @@ makeBarChart() {
           return d.value;
         }),
       ]);
-
-      // append the rectangles for the bar chart
+},
+```
+### Appending the rectangles for the bar chart
+```Javascript
       svg
         .selectAll(".bar")
         .data(data)
@@ -120,5 +123,4 @@ makeBarChart() {
       this.y = y;
       this.width = width;
       this.height = height;
-},
 ```
