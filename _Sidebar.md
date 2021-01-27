@@ -1,10 +1,8 @@
-## Home
 ### :house_with_garden: &nbsp; [Home](https://github.com/HappyPantss/frontend-applications/wiki)<br>
 
 ## Improvements/ Retake 
 ### :scissors: &nbsp; [Improvements](https://github.com/HappyPantss/frontend-applications/wiki/Improvements)<br>
 
-# Assignments
 ## Frontend Applications
 ### :pushpin: &nbsp; [Choosing framework](https://github.com/HappyPantss/frontend-applications/wiki/Framework)<br>
 ### :broom: &nbsp; [Process](https://github.com/HappyPantss/frontend-applications/wiki/Process)<br>
