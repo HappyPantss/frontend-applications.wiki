@@ -10,11 +10,14 @@
 ### :bar_chart: &nbsp; [Improvements](https://github.com/HappyPantss/frontend-applications/wiki/Improvements)<br>
 
 ## Frontend Data
-### :paperclip: &nbsp; [Concept](https://github.com/HappyPantss/frontend-applications/wiki/ConceptFD)<br>
-### :pushpin: &nbsp; [Choosing framework](https://github.com/HappyPantss/frontend-applications/wiki/DebriefFD)<br>
-### :mag_right: &nbsp; [Learning framework](https://github.com/HappyPantss/frontend-applications/wiki/ResearchFD)<br>
-### :paperclip: &nbsp; [Fetching data](https://github.com/HappyPantss/frontend-applications/wiki/ConceptFD)<br>
-### :broom: &nbsp; [Cleaning data](https://github.com/HappyPantss/frontend-applications/wiki/ConceptFD)<br>
-### :paperclip: &nbsp; [Components and states](https://github.com/HappyPantss/frontend-applications/wiki/ConceptFD)<br>
-### :bar_chart: &nbsp; [Visualizing](https://github.com/HappyPantss/frontend-applications/wiki/ConceptFD)<br>
-### :bar_chart: &nbsp; [Improvements](https://github.com/HappyPantss/frontend-applications/wiki/ImprovementsFD)<br>
+## Functional-programming
+### :mag_right: &nbsp; [Research](https://github.com/HappyPantss/frontend-data/wiki/Research)<br>
+### :paperclip: &nbsp; [Concept](https://github.com/HappyPantss/frontend-data/wiki/Concept)<br>
+
+## Functional patterns
+### :books: &nbsp; [Fetching data](https://github.com/HappyPantss/frontend-data/wiki/Fetching)<br>
+### :broom: &nbsp; [Transforming data](https://github.com/HappyPantss/frontend-data/wiki/Transforming)<br>
+### :bar_chart: &nbsp; [Visualizing data](https://github.com/HappyPantss/frontend-data/wiki/Visualizing)<br>
+
+## Process
+### :open_book: &nbsp; [Dailylog](https://github.com/HappyPantss/frontend-data/wiki/Dailylog)<br>
