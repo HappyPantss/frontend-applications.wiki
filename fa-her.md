@@ -62,7 +62,7 @@ updateData2014() {
         })
         .attr("font-family", "'Roboto', sans-serif")
         .attr("font-size", "0.8rem")
-        .attr("font-weiht", "400")
+        .attr("font-weight", "400")
         .attr("fill", "white");
     }
 ```
