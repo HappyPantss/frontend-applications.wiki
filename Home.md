@@ -1,6 +1,6 @@
 Welcome to the frontend-applications wiki!
 
-## Improvements/ Retake 
+## Improvements/ Retake for FA & FD
 ### :scissors: &nbsp; [Improvements](https://github.com/HappyPantss/frontend-applications/wiki/Improvements)<br>
 
 ## Frontend Applications
