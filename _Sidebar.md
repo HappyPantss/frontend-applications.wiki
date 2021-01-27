@@ -1,5 +1,3 @@
-### :house_with_garden: &nbsp; [Home](https://github.com/HappyPantss/frontend-applications/wiki)<br>
-
 ## Improvements/ Retake 
 ### :scissors: &nbsp; [Improvements](https://github.com/HappyPantss/frontend-applications/wiki/Improvements)<br>
 
