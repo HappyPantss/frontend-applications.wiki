@@ -5,7 +5,6 @@
 ### :pushpin: &nbsp; [Choosing framework](https://github.com/HappyPantss/frontend-applications/wiki/Framework)<br>
 ### :broom: &nbsp; [Process](https://github.com/HappyPantss/frontend-applications/wiki/Process)<br>
 ### :paperclip: &nbsp; [Components and states](https://github.com/HappyPantss/frontend-applications/wiki/Components)<br>
-### :bar_chart: &nbsp; [Visualizing](https://github.com/HappyPantss/frontend-applications/wiki/Visualizing)<br>
 
 ## Frontend Data
 ### :mag_right: &nbsp; [Research](https://github.com/HappyPantss/frontend-data/wiki/Research)<br>
