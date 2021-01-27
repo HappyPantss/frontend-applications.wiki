@@ -1,5 +1,0 @@
-# What have I improved?
-* 
-* 
-* 
-
