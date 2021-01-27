@@ -1,5 +1,5 @@
 ## Improvements/ Retake 
-### :bar_chart: &nbsp; [Improvements](https://github.com/HappyPantss/frontend-applications/wiki/Improvements)<br>
+### :scissors: &nbsp; [Improvements](https://github.com/HappyPantss/frontend-applications/wiki/Improvements)<br>
 
 ## Assignments
 ### :house_with_garden: &nbsp; [Home](https://github.com/HappyPantss/frontend-applications/wiki)<br>
