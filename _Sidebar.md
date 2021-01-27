@@ -1,8 +1,7 @@
 ## Improvements/ Retake for FA & FD
 ### :scissors: &nbsp; [Process](https://github.com/HappyPantss/frontend-applications/wiki/ProcessHER)<br>
-### :scissors: &nbsp; [Components and states](https://github.com/HappyPantss/frontend-applications/wiki/ComponentsHER)<br>
-### :scissors: &nbsp; [Fetching data](https://github.com/HappyPantss/frontend-applications/wiki/FetchingHER)<br>
-### :scissors: &nbsp; [Visualizing data OLD](https://github.com/HappyPantss/frontend-applications/wiki/VisualizingHER)<br>
+### :scissors: &nbsp; [Frontend Applications](https://github.com/HappyPantss/frontend-applications/wiki/ComponentsHER)<br>
+### :scissors: &nbsp; [Frontend Data](https://github.com/HappyPantss/frontend-applications/wiki/FetchingHER)<br>
 
 ## Frontend Applications
 ### :pushpin: &nbsp; [Choosing framework](https://github.com/HappyPantss/frontend-applications/wiki/Framework)<br>
