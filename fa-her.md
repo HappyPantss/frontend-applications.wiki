@@ -5,5 +5,5 @@
 ## Improvements
 * Bar component reused
 * More information in wiki
- * Arguments for framework
+  * Arguments for framework
 
