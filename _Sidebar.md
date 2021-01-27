@@ -15,7 +15,7 @@
 ### :paperclip: &nbsp; [Concept](https://github.com/HappyPantss/frontend-data/wiki/Concept)<br>
 ### :books: &nbsp; [Fetching data](https://github.com/HappyPantss/frontend-data/wiki/Fetching)<br>
 ### :broom: &nbsp; [Transforming data](https://github.com/HappyPantss/frontend-data/wiki/Transforming)<br>
-### :bar_chart: &nbsp; [Visualizing data](https://github.com/HappyPantss/frontend-data/wiki/Visualizing)<br>
+### :chart_with_upwards_trend: &nbsp; [Visualizing data](https://github.com/HappyPantss/frontend-data/wiki/Visualizing)<br>
 
 ## Process
 ### :open_book: &nbsp; [Dailylog](https://github.com/HappyPantss/frontend-data/wiki/Dailylog)<br>
