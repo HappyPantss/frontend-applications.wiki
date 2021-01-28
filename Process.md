@@ -28,9 +28,7 @@ Old sketches:
 
 After struggling with the line chart, I was going to make a bar chart, because a lot of other students made a bar chart, and they could help me with this.
 
-I was not very happy with the finale of my bar chart. It missed a lot of things like a tooltip, interaction and the code was meh. The outcome:
-
-[image]
+I was not very happy with the finale of my bar chart. It missed a lot of things like a tooltip, interaction and the code was meh.
 
 After my assessment with Laurens he gave me this feedback:
 Verhaaltje is er maar geen interactie mogelijk. Component voor bar niet reused. Gebruiker kan state niet beïnvloeden. Wiki bijna helemaal leeg. Geeft aan dat het een struggle was maar kan er weinig van terug zien. State en lifecycle nog niet echt verwerkt dus kan ik niet naar vragen. Werk argumenten voor framework.
@@ -40,3 +38,15 @@ A lot of improvement was needed after all that feedback. I wrote down all the po
 I switched a lot between some data I wanted to use. I had to think a lot about which data I was about to use. But in the end I knew.
 
 ## Struggles
+### First Frontend Data pie chart:
+I wanted to make a good looking pie chart, but because it was the first time working with D3, it was really difficult to do in such short period of time. A thing that really frustrated me as well, was make a nice tooltip, but I had to less knowledge about everything.
+
+### First Frontend Applications bar chart:
+Making the update function was really a challenge for me. Because I was struggling a long time, I gave it up, and wanted to work on in for my retake.
+
+### Retake Frontend Applications/ Frontend Data:
+At first, I was struggling with the kind of data. I was about to show all the years together, and show how many P + R locations there were made per year. But I could not come up with a update function for that.
+
+Something I really wanted to do, was fetching the data from the API, but this was way to much work, and because I already passed Functional Programming, it was not a must.
+
+I wanted to show a tooltip by hovering, but this was way to complicated. I searched the internet for solutions, and asked a friend of mine. But it did not work. So I decided to show the values on top of the bars.
