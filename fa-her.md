@@ -1,8 +1,8 @@
 # Improvements for Frontend Applications
 ## Improvements
-* [Interaction]()
-* [Reused bar component]()
-* [Lifecyles]()
+* [Interaction](#interaction)
+* [Reused bar component](#reused-bar-component)
+* [Lifecyles](#lifecycles)
 * [More information in wiki]()
   * [Arguments for framework]()
   * [Struggles]()
