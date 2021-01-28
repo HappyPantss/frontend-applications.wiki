@@ -1,6 +1,6 @@
 # Improvements for Frontend Data
 ## Improvements
-* [Update function]()
+* [Update function](#update-function)
 * [More information in wiki]()
 * [Style]()
 
