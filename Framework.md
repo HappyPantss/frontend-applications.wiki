@@ -11,17 +11,36 @@ The framework that I choose, is VUE.JS. Vue (pronounced /vjuː/, like view) is a
 ## Arguments
 ### Vue
 **Pros:**
-- Lightweight
-- Low Complexity
-- Virtual DOM
-- Low Learning Curve (Beginner friendly)
-- Easy to build with Vue cli
+* Lightweight (performant and fast)
+* Low Complexity
+* Virtual DOM
+* Good and intuitive documentation
+* Low Learning Curve (Beginner friendly)
+* Easy to build with Vue cli
 
 **Cons:**
-- Smaller Community
+* Smaller Community
+* Fewer resources
+* Over flexibility at times
 
 ### React
 **Pros:**
-- 
+* Easy to lean and use
+* Component-based: reusable code
+* Performant and fast
+* Large community
+
+**Cons:**
+* JSX is required
+* Less effective documentation
 
 ### Svelte
+**Pros:**
+* No virtual DOM
+* Truly reactive
+* Easy to learn and use
+* Component-based: reusable code
+
+**Cons:**
+* Small community
+* Confusion in variable names and syntax
