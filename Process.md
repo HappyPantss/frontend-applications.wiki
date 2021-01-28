@@ -6,13 +6,15 @@ The first website I delivered for this assignment was not approved. On this page
 ## First Frontend Data delivery process:
 First time working with D3, I wanted to make a pie chart because I thought it was easy and cool. So I made some sketches:
 
-[images]
+![Pie Sketch 1](https://i.imgur.com/IqLK7JJ.png)
+![Pie Sketch 2](https://i.imgur.com/vBm3yu3.png)
+![Bar Sketch 2](https://i.imgur.com/Oiq2FTI.png)
 
 I also sketched a bar chart, because I wanted to make some more ideas. But I liked the pie chart idea more, so I began to code.
 It was all new for me, so had some struggle to come through all of it. The pie chart was made, but a lot of things missed. I had trouble with making an update function. So I just let it go, also making a nice tooltip was very difficult for me.
 Sometimes I asked some things in the Teams chat, and when someone reacted, I found it very difficult to understand, and to go on with my work. A big issue also was that I did not ask everything what I was dealing with. I rather sit in the class and ask my classmates/ teachers for help. But fine, in the end I was happy with what I did. It looked like this:
 
-[image]
+![FD Pie](https://i.imgur.com/QPOQOLO.gif)
 
 Then I had the assessment, and got some feedback:
 "Heeft een pie chart, redelijk matige d3 interactie, wat er is is wel goed gedocumenteerd, mag evt wel meer in de wiki, functional programming beetje lacking ,maar wel veel verstand, kan alles uitleggen, presentatie van d3 is mwah mwah"
@@ -21,7 +23,8 @@ Then I had the assessment, and got some feedback:
 My first ideas were to make a line chart, but after trying a lot of coding a line chart, I realized it would not work. 
 Old sketches:
 
-[images] 
+![Line Sketch 1](https://i.imgur.com/r1neGDH.png)
+![Line Sketch 2](https://i.imgur.com/GuHFZWS.png)
 
 After struggling with the line chart, I was going to make a bar chart, because a lot of other students made a bar chart, and they could help me with this.
 
