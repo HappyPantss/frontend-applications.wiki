@@ -121,5 +121,12 @@ First I tried to add a tooltip using the function .on("mouseover"), but that was
 ```
 
 ## Reused bar component
+In my old code I made two components with the same code for the same bar chart with different data. Now I use 1 bar chart component.
 
 ## Lifecycles
+In my project I use `mounted()`. This lifecycle hook makes sure it is not rendering during server-side. It happens when all of the things are loaded.
+```Javascript
+mounted() {
+    this.makeBarChart();
+  }
+```
