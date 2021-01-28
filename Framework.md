@@ -8,6 +8,8 @@ There were 4 choices we could choose from. But we were in groups of 6, and the t
 ## My choice
 The framework that I choose, is VUE.JS. Vue (pronounced /vjuː/, like view) is a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. On the other hand, Vue is also perfectly capable of powering sophisticated Single-Page Applications when used in combination with modern tooling and supporting libraries. [Source](https://vuejs.org/v2/guide/)
 
+I choose Vue, because I used it once before, but not too much. For my internship, my teammate and I choose Vue, because he knew how to write it. I followed some tutorials, and it appealed to me. Because I wanted to learn more about Vue, I choose this framework.
+
 ## Arguments
 ### Vue
 **Pros:**
