@@ -1,7 +1,4 @@
 # Improvements for Frontend Applications
-## Feedback
-"Verhaaltje is er maar geen interactie mogelijk. Component voor bar niet reused. Gebruiker kan state niet beinvloeden. Wiki bijna helemaal leeg. Geeft aan dat het een struggle was maar kan er weinig van terug zien. State en lifecycle nog niet echt verwerkt dus kan ik niet naar vragen. Werk argumenten voor framework."
-
 ## Improvements
 * [Interaction]()
 * [Reused bar component]()
@@ -24,9 +21,10 @@ With the press on the code from the button below, all the data will change.
 />
 ```
 
-Code to change the data.
+### Code to change the data.
 ```Javascript
-this.year = "2013";
+   makeBarChart() {
+      this.year = "2013";
       let data = this.year2013;
 
       // Format the data
@@ -127,6 +125,7 @@ this.year = "2013";
         .attr("font-size", "0.8rem")
         .attr("font-weight", "400")
         .attr("fill", "white");
+    }
 ```
 I used this function multiple times, to change all the years. I tried to make just 1 function for all the years, but that did not work out.
 
@@ -158,7 +157,8 @@ First I tried to add a tooltip using the function .on("mouseover"), but that was
         .attr("font-weight", "400")
         .attr("fill", "white");
 ```
-### In all update functions
+## Update functions
+### Code to change the data.
 ```Javascript
 updateData2014() {
       // Change year to 2014 and fetch js data
@@ -183,4 +183,31 @@ updateData2014() {
     }
 ```
 
-## Reused bar component
+### Information
+```Javascript
+// All the value texts changes
+      d3
+        .selectAll(".labelText")
+        .data(data)
+        .transition()
+        .duration(1000)
+        // When value is 0, delete the labels
+        .text((d) => {
+          if (d.value != 0) {
+            return d.value;
+          } else {
+            return null
+          }
+        })
+        .attr("text-anchor", "middle")
+        .attr("x", (d, i) => {
+          return i * (860 / data.length) + (500 / data.length - 1);
+        })
+        .attr("y", (d) => {
+          return this.y(d.value) - 10;
+        })
+        .attr("font-family", "'Roboto', sans-serif")
+        .attr("font-size", "0.8rem")
+        .attr("font-weight", "400")
+        .attr("fill", "white");
+```
