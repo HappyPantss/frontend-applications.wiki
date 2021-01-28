@@ -46,6 +46,7 @@
           "translate(" + this.margin.left + "," + this.margin.top + ")"
         );
 ```
+### Setting the ranges
 ```Javascript
       // Set the ranges
       this.x = d3
