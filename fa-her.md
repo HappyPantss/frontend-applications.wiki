@@ -45,7 +45,8 @@
           "transform",
           "translate(" + this.margin.left + "," + this.margin.top + ")"
         );
-
+```
+```Javascript
       // Set the ranges
       this.x = d3
         .scaleBand()
@@ -56,7 +57,10 @@
           })
         )
         .padding(0.1);
-      // aDdd the x Axis
+```
+### Adding axis's
+```Javascript
+      // Add the x Axis
       svg
         .append("g")
         .attr("transform", "translate(0," + this.height + ")")
