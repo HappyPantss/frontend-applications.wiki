@@ -36,3 +36,4 @@ Verhaaltje is er maar geen interactie mogelijk. Component voor bar niet reused. 
 A lot of improvement was needed after all that feedback. I wrote down all the points I had to retake. What do I want to make, what data to use etc.
 I switched a lot between some data I wanted to use. I had to think a lot about which data I was about to use. But in the end I knew.
 
+## Struggles
