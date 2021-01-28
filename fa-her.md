@@ -122,4 +122,4 @@ First I tried to add a tooltip using the function .on("mouseover"), but that was
 
 ## Reused bar component
 
-## Lifecyles
+## Lifecycles
