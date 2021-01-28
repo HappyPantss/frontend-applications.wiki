@@ -1,8 +1,8 @@
 # Improvements for Frontend Data
 ## Improvements
 * [Update function](#update-function)
+* [Style](#style)
 * [More information in wiki]()
-* [Style]()
 
 ## Interaction
 ### Update function
@@ -74,3 +74,6 @@ updateData2014() {
         .attr("font-weight", "400")
         .attr("fill", "white");
 ```
+## Style
+The style has improved since last time, I used some colors on hover and active.
+![Style](https://i.imgur.com/KPqiDE0.png)
