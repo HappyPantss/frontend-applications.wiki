@@ -3,9 +3,9 @@
 * [Interaction](#interaction)
 * [Reused bar component](#reused-bar-component)
 * [Lifecyles](#lifecycles)
-* [More information in wiki]()
-  * [Arguments for framework]()
-  * [Struggles]()
+* More information in wiki
+  * [Arguments for framework](https://github.com/HappyPantss/frontend-applications/wiki/Framework)
+  * [Struggles](https://github.com/HappyPantss/frontend-applications/wiki/Process#struggles)
 
 ## Interaction
 ### Making the bar chart
