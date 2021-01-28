@@ -127,7 +127,6 @@ With the press on the code from the button below, all the data will change.
         .attr("fill", "white");
     }
 ```
-I used this function multiple times, to change all the years. I tried to make just 1 function for all the years, but that did not work out.
 
 ### Information
 First I tried to add a tooltip using the function .on("mouseover"), but that was too difficult. Then I come up with an other option, that was putting the value on top of the bar.
@@ -158,6 +157,7 @@ First I tried to add a tooltip using the function .on("mouseover"), but that was
         .attr("fill", "white");
 ```
 ## Update functions
+I used this function multiple times, to change all the years. I tried to make just 1 function for all the years, but that did not work out. that is why I wrote the same function a multiple times. The names are `updateData2014(), updateData2015(), updateData2015(), updateData2018(), updateData2019()`. 
 ### Code to change the data.
 ```Javascript
 updateData2014() {
