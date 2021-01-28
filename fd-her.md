@@ -1,6 +1,7 @@
 # Improvements for Frontend Data
 ## Improvements
 * [Update function](#update-function)
+* [Data](#data)
 * [Style](#style)
 * [More information in wiki]()
 
@@ -74,6 +75,104 @@ updateData2014() {
         .attr("font-weight", "400")
         .attr("fill", "white");
 ```
+## Data
+### Making the data
+The next code examples are from the data from 2013. In all the 5 years, the array is the same, but the data is different. And all the lines are the same, but with an other name.
+```Javascript
+export default [{
+        "info": "Januari",
+        "value": 0,
+    },
+    {
+        "info": "Februari",
+        "value": 0,
+    },
+    {
+        "info": "Maart",
+        "value": 0,
+    },
+    {
+        "info": "April",
+        "value": 0,
+    },
+    {
+        "info": "Mei",
+        "value": 0,
+    },
+    {
+        "info": "Juni",
+        "value": 0,
+    },
+    {
+        "info": "Juli",
+        "value": 0,
+    },
+    {
+        "info": "Augustus",
+        "value": 0,
+    },
+    {
+        "info": "September",
+        "value": 7,
+    },
+    {
+        "info": "Oktober",
+        "value": 3,
+    },
+    {
+        "info": "November",
+        "value": 20,
+    },
+    {
+        "info": "December",
+        "value": 0,
+    }
+]
+```
+### Collecting data
+`BarChart.vue`
+```Javascript
+import year2013 from "../helpers/2013";
+
+export default {
+  names: "BarChart",
+  props: {
+    data: {
+      type: Array,
+      required: true,
+      },
+   },
+}
+```
+### Data property
+```Javascript
+  data() {
+       return {
+         year: "2013",
+         svgElement: Object,
+         x: Function,
+         y: Function,
+         width: Number,
+         height: Number,
+         year2013: year2013,
+     };
+```
+### Method
+```Javascript
+    makeBarChart() {
+      this.year = "2013";
+      let data = this.year2013;
+
+      // Format the data
+      data.forEach((d) => {
+        d.value = +d.value;
+      });
+
+      // Assign names to the info
+      const xValue = (d) => d.info;
+      const yValue = (d) => d.value;
+```
+
 ## Style
 The style has improved since last time, I used some colors on hover and active.
 ![Style](https://i.imgur.com/KPqiDE0.png)
