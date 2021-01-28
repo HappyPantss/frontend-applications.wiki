@@ -9,9 +9,8 @@
 
 ## Interaction
 ### Making the bar chart
-### Code to change the data.
+### Assign data
 ```Javascript
-   makeBarChart() {
       this.year = "2013";
       let data = this.year2013;
 
@@ -33,8 +32,10 @@
         (this.height = 500 - this.margin.top - this.margin.bottom);
 
       this.svgElement = d3.select("#d3-chart");
-
-      // Make svg
+```
+### Assign svg
+```Javascript
+ // Make svg
       const svg = d3
         .select("#d3-chart")
         .attr("width", this.width + this.margin.left + this.margin.right)
@@ -66,8 +67,10 @@
       // Add the y Axis
       this.yAxisG = svg.append("g").call(d3.axisLeft(this.y));
       this.svgElement = svg;
-
-      // Append the rectangles for the bar chart
+```
+### Making the rectangles
+```Javascript
+// Append the rectangles for the bar chart
       svg
         .selectAll(".bar")
         .data(data)
@@ -88,7 +91,6 @@
         .text((i) => {
           return xValue(i) + ": " + yValue(i) + " voorzieningen.";
         });
-    }
 ```
 ### Information
 ![Bar Chart Tooltip](https://i.imgur.com/TInSqbd.png)<br>
