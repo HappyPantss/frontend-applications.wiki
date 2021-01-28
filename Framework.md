@@ -1,13 +1,27 @@
 # Framework
-The framework that I use, is VUE.JS. Vue (pronounced /vjuː/, like view) is a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. On the other hand, Vue is also perfectly capable of powering sophisticated Single-Page Applications when used in combination with modern tooling and supporting libraries. [Source](https://vuejs.org/v2/guide/)
+## Choices
+There were 4 choices we could choose from. But we were in groups of 6, and the teachers wanted to divide it into groups of 2. So 2 people got the same choice, and could help each other out. That's right, 4 times 2 is not 6, but 8. But the teachers predicted no one would pick one of the choices, because that option was to make your own framework, but for the most people that was way to difficult. The other options were:
+* React
+* Vue
+* Svelte
+
+## My choice
+The framework that I choose, is VUE.JS. Vue (pronounced /vjuː/, like view) is a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects. On the other hand, Vue is also perfectly capable of powering sophisticated Single-Page Applications when used in combination with modern tooling and supporting libraries. [Source](https://vuejs.org/v2/guide/)
 
 ## Arguments
-**YES:**
+### Vue
+**Pros:**
 - Lightweight
 - Low Complexity
 - Virtual DOM
 - Low Learning Curve (Beginner friendly)
 - Easy to build with Vue cli
 
-**NO:**
+**Cons:**
 - Smaller Community
+
+### React
+**Pros:**
+- 
+
+### Svelte
