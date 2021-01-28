@@ -129,7 +129,7 @@ With the press on the code from the button below, all the data will change.
 ```
 
 ### Information
-![Bar Chart Tooltip](https://i.imgur.com/TInSqbd.png)
+![Bar Chart Tooltip](https://i.imgur.com/TInSqbd.png)<br>
 First I tried to add a tooltip using the function .on("mouseover"), but that was too difficult. Then I come up with an other option, that was putting the value on top of the bar.
 ```Javascript
       svg
